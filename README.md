@@ -1,0 +1,2 @@
+# My-first-project
+SHOPPING BILL CALCULATOR 
